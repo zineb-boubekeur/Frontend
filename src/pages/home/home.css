@@ -1,0 +1,78 @@
+.home-container {
+  padding: 40px;
+  min-height: 100vh;
+  background: #f5f6fa;
+}
+
+/* header */
+.home-header {
+  margin-bottom: 25px;
+}
+
+.home-header h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.home-header p {
+  color: #666;
+}
+
+/* grid */
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* card */
+.user-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: 0.2s;
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+}
+
+/* avatar */
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #6366f1;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+/* info */
+.info h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.info p {
+  margin: 2px 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.info span {
+  font-size: 12px;
+  color: #999;
+}
+
+/* error */
+.error {
+  color: red;
+  margin-bottom: 10px;
+}

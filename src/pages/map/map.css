@@ -1,0 +1,98 @@
+.map-page {
+  padding: 20px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.map-header {
+  margin-bottom: 16px;
+}
+
+.map-header h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.map-layout {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+}
+
+.leaflet-map {
+  flex: 1;
+  height: 600px;
+  border-radius: 12px;
+  z-index: 0;
+}
+
+.location-form {
+  width: 280px;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  height: fit-content;
+}
+
+.location-form h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.coords {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+.location-form input,
+.location-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.location-form textarea {
+  height: 80px;
+  resize: none;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.form-buttons button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-buttons button[type="submit"] {
+  background: #3b82f6;
+  color: white;
+}
+
+.form-buttons button[type="button"] {
+  background: #f3f4f6;
+  color: #333;
+}
+
+.success {
+  color: green;
+  margin-bottom: 10px;
+}
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}
